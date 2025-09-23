@@ -1,87 +1,122 @@
-# Welcome to React Router!
+# Friendly Dev Frontend 💻
 
-A modern, production-ready template for building full-stack React applications using React Router.
+This is the **frontend repository** for **Friendly Dev**, a dynamic blog platform built with React.  
+It demonstrates advanced frontend development practices such as **data fetching with React Router (framework mode)**, **state management**, and seamless integration with a **Headless CMS** and third-party services.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
-
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-## Getting Started
-
-### Installation
-
-Install the dependencies:
-
-```bash
-npm install
-```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+👉 The backend for this project is available in a **[this repository](https://github.com/Ninadshirsat/friendly-dev-backend)**.
 
 ---
 
-Built with ❤️ using React Router.
+## ✨ Key Features
+
+- **Advanced Routing & Data Fetching**
+  - Uses React Router (framework mode) for complex routing and efficient data loading.
+  - Implements `loader` and `clientLoader` functions, plus `HydrateFallback` for smooth hydration.
+
+- **Headless CMS Integration**
+  - Connects to **Strapi** to dynamically fetch and display blog posts, categories, and other content.
+
+- **Media Management**
+  - Integrated with **Cloudinary** for image storage, optimization, and delivery.
+
+- **Animations**
+  - Uses **Framer Motion** for rich, fluid animations and transitions.
+
+- **Content Display**
+  - Renders markdown from Strapi using a markdown library.
+  - Styles long-form content beautifully with **Tailwind Typography**.
+
+- **Data Handling**
+  - **JSON Server**: Mock backend for prototyping and development.
+  - **Pagination**: Efficiently handles large lists of blog posts.
+  - **Contact Form**: Integrated with **Formspree** for secure submissions.
+
+---
+
+## 🛠️ Technologies Used
+
+- **Frontend Framework:** React
+- **Build Tool:** Vite
+- **Routing:** React Router (Framework Mode)
+- **Styling:** Tailwind CSS, Tailwind Typography Plugin
+- **Animation:** Framer Motion
+- **CMS:** Strapi (Headless CMS)
+- **Media:** Cloudinary
+- **Forms:** Formspree
+- **Mock Backend:** JSON Server
+
+---
+
+## _⚙️ Installation_
+
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/Ninadshirsat/friendly-dev-frontend.git
+   ```
+
+2. **Navigate to the project directory**:
+
+   ```bash
+   cd friendly-dev-frontend
+   ```
+
+3. **Install dependencies**:
+
+   ```bash
+   npm install
+   ```
+
+## _🔧 Configuration_
+
+Before running the app, create a .env file in the root of the project and add:
+
+env
+VITE_STRAPI_URL=<Your Strapi API URL>
+VITE_API_URL=<Your localhost ID>
+
+## 🚀 Usage
+
+Start JSON Server (for mock backend during development):
+
+    ```bash
+    npx json-server --watch db.json --port 8000
+    ```
+
+Ensure you have json-server installed globally or as a dev dependency.
+
+Start the development server:
+
+    ```bash
+    npm run dev
+    ```
+
+Open your browser and visit: http://localhost:5173
+
+🤝 Contributing
+Contributions are always welcome!
+
+1. **Fork the project**
+
+2. **Create your feature branch**
+
+```bash
+git checkout -b feature/AmazingFeature
+```
+
+3. **Commit your changes**
+
+```bash
+git commit -m 'Add some AmazingFeature'
+```
+
+4. **Push to the branch**
+
+```bash
+git push origin feature/AmazingFeature
+```
+
+5. **Open a Pull Request**
+
+_License_
+Distributed under the MIT License. See LICENSE for more information.
