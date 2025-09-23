@@ -7,7 +7,7 @@ It demonstrates advanced frontend development practices such as **data fetching 
 
 ---
 
-## ✨ Key Features
+## ✨ _Key Features_
 
 - **Advanced Routing & Data Fetching**
   - Uses React Router (framework mode) for complex routing and efficient data loading.
@@ -33,7 +33,7 @@ It demonstrates advanced frontend development practices such as **data fetching 
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ _Technologies Used_
 
 - **Frontend Framework:** React
 - **Build Tool:** Vite
@@ -51,21 +51,21 @@ It demonstrates advanced frontend development practices such as **data fetching 
 
 1. **Clone the repository**:
 
-   ```bash
-   git clone https://github.com/Ninadshirsat/friendly-dev-frontend.git
-   ```
+```bash
+git clone https://github.com/Ninadshirsat/friendly-dev-frontend.git
+```
 
 2. **Navigate to the project directory**:
 
-   ```bash
-   cd friendly-dev-frontend
-   ```
+```bash
+cd friendly-dev-frontend
+```
 
 3. **Install dependencies**:
 
-   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 
 ## _🔧 Configuration_
 
@@ -75,7 +75,7 @@ env
 VITE_STRAPI_URL=<Your Strapi API URL>
 VITE_API_URL=<Your localhost ID>
 
-## 🚀 Usage
+## 🚀 _Usage_
 
 Start JSON Server (for mock backend during development):
 
