@@ -67,6 +67,27 @@ cd friendly-dev-frontend
 npm install
 ```
 
+## Live Demo Setup
+
+This project consists of **two repositories deployed on different hosting websites**:
+
+- **Backend (Strapi CMS):** [Friendly Dev Backend](https://friendly-dev-backend-01d6.onrender.com)
+- **Frontend (React App):** [Friendly Dev Frontend](https://friendly-dev-frontend-taupe.vercel.app)
+
+### 🛠 How to Run
+
+1. **Start the Backend First**  
+   The backend (Strapi CMS) must be running before the frontend can fetch data.
+   - Local: `npm run develop` (backend repo)
+   - Or use the deployed backend: [https://friendly-dev-backend-01d6.onrender.com](https://friendly-dev-backend-01d6.onrender.com)
+
+2. **Then Start the Frontend**  
+   Once the backend is running:
+   - Local: `npm run dev` (frontend repo)
+   - Or use the deployed frontend: [https://friendly-dev-frontend-taupe.vercel.app](https://friendly-dev-frontend-taupe.vercel.app)
+
+> ⚠️ **Important:** Always ensure the backend is running before starting the frontend, otherwise the app will not load blog data.
+
 ## _🔧 Configuration_
 
 Before running the app, create a .env file in the root of the project and add:
