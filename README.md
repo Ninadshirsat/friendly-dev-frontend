@@ -79,17 +79,17 @@ VITE_API_URL=<Your localhost ID>
 
 Start JSON Server (for mock backend during development):
 
-    ```bash
-    npx json-server --watch db.json --port 8000
-    ```
+```bash
+npx json-server --watch db.json --port 8000
+```
 
 Ensure you have json-server installed globally or as a dev dependency.
 
 Start the development server:
 
-    ```bash
-    npm run dev
-    ```
+```bash
+npm run dev
+```
 
 Open your browser and visit: http://localhost:5173
 
