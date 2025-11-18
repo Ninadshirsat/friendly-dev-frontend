@@ -4,13 +4,13 @@ const AboutPage = () => {
       {/* Intro */}
       <div className="flex flex-col md:flex-row md:items-start items-center gap-10 mb-12">
         <img
-          src="/images/profile.jpg"
+          src="/images/profile.png"
           alt="profile"
           className="w-40 h-40 rounded-full object-cover border-4 border-blue-500 shadow-md"
         />
         <div>
           <h1 className="text-3xl font-bold text-white mb-2">
-            Hey, I'm Brad 👋
+            Hey, I'm Ninad 👋
           </h1>
           <p className="text-gray-300 text-lg">
             I'm a passionate web developer and content creator who loves
@@ -41,11 +41,7 @@ const AboutPage = () => {
           "Vue",
           "Tailwind CSS",
           "Node.js",
-          "Laravel",
-          "Prisma",
           "MongoDB",
-          "PostgreSQL",
-          "Appwrite",
           "Docker",
         ].map((tech) => (
           <li key={tech} className="bg-gray-700 px-3 py-1 rounded-md">
